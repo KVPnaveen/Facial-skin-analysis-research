@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+data/
+test_images/
+*.log
+.DS_Store
+.vscode/
+.idea/

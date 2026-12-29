@@ -1,0 +1,416 @@
+{
+  "seed": 42,
+  "class_names": [
+    "combination",
+    "dry",
+    "normal",
+    "oily",
+    "sensitive"
+  ],
+  "train": [
+    {
+      "path": "data/skin_types/oily/oily_5e3cf44ea1926672a761_jpg.rf.6ee405574d219dc4ba9c728691d7ae5a.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (15).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/normal/normal_247fd7f1c6dafc8f621a_jpg.rf.3c8afb82ebbfad308bdd2523eb63f4b1.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/normal/normal_3a9aef121f54bea1361b_jpg.rf.d94e39deeb4b4173397fbd172bee1f3c.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/dry/dry_4e342ada282e73d14463_jpg.rf.3e22185034c87e49e38bf16b7c05d70f.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/oily/oily_3cae428761b4575eca4b_jpg.rf.115345081ad84cf6a973e2520322681d - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/combination/dry_f2bf28f76da4c8c548f5_jpg.rf.4822f4cf3f3b806155c30e8f78f6e622.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/oily/oily_3c50a762c75621e99c88_jpg.rf.12cd10f5ff383579cace52ca51354500.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/combination/combination_-_1ab5aa9d9e4453f71811_jpg.rf.2ffcb1398f14fc631f2c4dcb259f936e.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/sensitive/various_selfie_skin_with_many_pores_2cf3ea71460f7e4bffd7_jpg.rf.991c51fe12a2dabd0867c6b31be4b508.jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/oily/oily_2ae88da3c97f07226d5b_jpg.rf.a313ac1a1fb590af1faded82265d5bf1 - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/dry/dry_2bb5bbfc1d4e4c38a0f3_jpg.rf.f5b4b0289a0b0675e5405ae941042a8e.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (1).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/oily/oily_3d282a23605fb4946192_jpg.rf.d32cfea128add9de74a2706f140e86c5 - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/dry/dry_797659773eb9ee57ec1c_jpg.rf.f3796a0e216897914ee2b7861eba321c.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/dry/dry_4b06e68067862ee761ab_jpg.rf.52e7f8c3af0d6b1dd3e3f224b735fc18.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/normal/normal_017e7a5216e6dff6cdd4_jpg.rf.00de0a968c3d20e84f21afb3455bc79f.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/combination/combination_-_0b1a47e9eaa155a8b8db_jpg.rf.4dc6afa74b2b5f72e953cf0fd8bc9984.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (5).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/normal/normal_a91ae7499b4aad0fd803_jpg.rf.4973ff5e9fca97488953c96cce838ce5.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/dry/dry_24ac10fcdac02b8dce2c_jpg.rf.75b4fddb02f9b24c27832760d97816dd.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/combination/dry_ded9f7a6131df5bdc061_jpg.rf.2af09aca99c3e1a7a230283c68772047.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/combination/dry_ee3321d1ce9ebfa99ae6_jpg.rf.9078673e636d3bb69020273a52d8032c.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/dry/dry_1d484c5c6efe77be4aa0_jpg.rf.382677a03d597baeb4af73c441e950ad.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (6).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/oily/oily_3ef1a5c97745129eb6d6_jpg.rf.c8b30259d8d10d9422f0d3ff4a7aa49f - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/oily/oily_2a1b7caf0095ebe6658e_jpg.rf.8ca688883028376eef673101f3f724dd - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (3).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/oily/oily_02acff5368afeeae6ee7_jpg.rf.715ca91c52b729dce702646a19a232a4 - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/dry/dry_3af68a1937218e391938_jpg.rf.887034e8a26de13c8f34a412cb1d2d33.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/oily/oily_6f2c6de2fa9fd9517ba2_jpg.rf.6903d88bbbd6e309c2d6696e676310ab - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/normal/normal_799f3254b84e7558e86c_jpg.rf.a4e3d796a0f34e59e2811b3f4801c385.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/combination/dry_ed34be4db7bc534192d4_jpg.rf.8e6fb7af7fca1597d604e01b297e8ad1.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/combination/dry_f7199e2399c68af82d8d_jpg.rf.ae1cc3772bdbbe9ddaa451900b09d118.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/sensitive/various_selfie_skin_with_many_pores_4a72746b18d4ae67a467_jpg.rf.b1f49b39f2a37e7a528a4c5363d3883d.jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/sensitive/various_selfie_skin_with_many_pores_3a03a55de148725bbf95_jpg.rf.5366013bfb05c4ed2ca3f21def0e7113.jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/normal/normal_4359caf0fce679e83c27_jpg.rf.eb7c38b04eab7ee53df5a0a8f2b3265a.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/dry/dry_4dd71cc3c0d7d93919a4_jpg.rf.a2584b437ee084529a4bad6bf8371d46.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/dry/dry_36f345ab7701ec91d330_jpg.rf.abf1ebd8031d8710257168b21f171814.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/oily/oily_2fc9e195830724f52f7b_jpg.rf.defbde47ce25b9313ca7b6cedec2d0c2 - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/normal/normal_2b8c3708237d9a42f1c6_jpg.rf.4ce79a7a80c2cb7b5879c46ab213de3f.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (7).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/dry/dry_1dabdd66be036b73a031_jpg.rf.d29c9671e08ca43a5d6bd40085790ff3.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/oily/oily_5e2b3407644f276c0e58_jpg.rf.c502062a7ed06c05d498f2e557cf0e20.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/normal/normal_d3a269d65680b84bab29_jpg.rf.55e66d5428aa9b509e56fc791b10cf2b.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/combination/combination_-_0bc5ca1194a13cfd7b9a_jpg.rf.afbbd6a3343762ce702469f48d98334e.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (11).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (13).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/combination/dry_e12ebb796c236c40e733_jpg.rf.3903b04f6f96655496a91408c2ef3b78.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/dry/dry_3b2bce9935cd432be1e6_jpg.rf.d1aa12cdb317c663772eab24add2fbbc.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/normal/normal_13b6a628a6c75816b6e8_jpg.rf.ab95b1a08a93086683cf68df5992f295.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/normal/normal_ac223b0aac8319751061_jpg.rf.46ffc21b6bee315748ce626b47cbb1d0.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/normal/normal_7d00a675b9fabb9780d8_jpg.rf.3ba7f8e5db8941144c0690dc2ce4b1e5.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/combination/dry_ddfbeb65a6508870eea4_jpg.rf.7feabe9b37ab711ccf9fcfd79b5a0b4b.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/normal/normal_385fa27e0c389c2a6ceb_jpg.rf.ae9196bf9990df4c2438b269839c70fc.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (14).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/normal/normal_c1522c462c10fab6dfa6_jpg.rf.e17349e24b84049c15604e082f789589.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (4).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/dry/dry_5aa5701d1870f076fd81_jpg.rf.a7bb79abb737b4ab8f9d756c148b1b57.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/oily/oily_4b86102cdee1ca19241e_jpg.rf.764db44ca10fac765743b00e549707e5 - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/combination/dry_e98bc8a717696cd7dad2_jpg.rf.57e0724e4e3fef480eb5b1fecaf0eebd.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/dry/dry_31dc5805e43b23d34f97_jpg.rf.95df5564257813b16e15b6a4db365841.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/combination/combination_-_0ee49c61b5d7077a7320_jpg.rf.0ada5aac4d3fd38a7413a10596f1a0b8.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/oily/oily_6ae1bc85ab38675076a3_jpg.rf.87cfb66789e9885701a6df0745991b94.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/combination/combination_-_0ae4750178f9d19c5e5b_jpg.rf.8bea22133947c54121932b85682b24cc.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/combination/dry_f46826664f76d8527bc3_jpg.rf.82cabbd4ac7462ae7846c2206ee53aad.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (10).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/oily/oily_2b3033454fa19bade3e4_jpg.rf.8a2f1824d5cbbf1c5ab4b87882327994 - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/dry/dry_f4c75ef538f8f6738965_jpg.rf.97034b4ecac474a5dc21595eec50e10f.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/normal/normal_60b2d2a498b61adb9d6f_jpg.rf.2cafbf04a008f8586c6743aa43fa99ba.jpg",
+      "label": "normal"
+    }
+  ],
+  "validation": [
+    {
+      "path": "data/skin_types/combination/dry_e8b9b83f919551f87e22_jpg.rf.90fb072d5719c5bab1c91dd8078c6d82.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/sensitive/images.jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/dry/dry_3cff4d4b05b7b88def12_jpg.rf.61f7ed0c6569bde348734178e19a55f7.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/oily/oily_1e11a4d70bb311f48c7c_jpg.rf.4a08314c8329103c7db26ae249af1fe3 - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (8).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/normal/normal_d52e2a918a52dfae1fd1_jpg.rf.f579a5c64e7f5d39038df221b4d15384.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/normal/normal_3c2a7cfb871d34c09d0b_jpg.rf.21c21b918715d95d3d3625b790063764.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/dry/dry_c06f8208ea26055c0a68_jpg.rf.25eeb78528f70016c046560c8ceaa343.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/combination/combination_-_1e392d0a8129fd9894e7_jpg.rf.a842a20fbcee26327ca39799fac62aba.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/combination/dry_df6b42013b85662caba1_jpg.rf.7cb540c0a7eb95e4c1d678bb96acd5c6.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/normal/normal_26c545215e4cd92863ae_jpg.rf.58c94f409e89c1c611a960ca51eed128.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/oily/oily_5e36fe85aba42c39c283_jpg.rf.3b30ff9a609083bfc72801644dba3eef - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (12).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/dry/dry_37d136436bc72a7af32b_jpg.rf.de068c89015846943a366caf6d37c188.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/oily/oily_06bf6d0bef1c1ab0195d_jpg.rf.ef2c1ad63fc6daf2cd385707191ef0a4 - Copy.jpg",
+      "label": "oily"
+    }
+  ],
+  "test": [
+    {
+      "path": "data/skin_types/combination/combination_-_1f4f7a6369c105d1c719_jpg.rf.383fd831153d0c7a36559603c1869d64.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/normal/normal_6b356a0239dd90157c90_jpg.rf.f1fb8b477ff74883cbb4b4e655631915.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (9).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/combination/dry_ebdb39b507ed04c00b19_jpg.rf.8cf8edaac901d310cc67d1b07f6210ff.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/oily/oily_4dfa0f5c548828cc97ec_jpg.rf.7413f82067671c63ec40fa75d41bcd33 - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/oily/oily_1ce986274b5d6037a4f2_jpg.rf.bef704d4af87c3cefd15212c5b40e07c - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/dry/dry_003e3600c061a59dc809_jpg.rf.ecd13783f4c1dd953cf5d240d880b810.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/oily/oily_4f5c0cf14250da99f98a_jpg.rf.dfb10d6777d6fa167142b6880f6b66bc - Copy.jpg",
+      "label": "oily"
+    },
+    {
+      "path": "data/skin_types/sensitive/images (2).jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/dry/dry_abc20b33688648c514df_jpg.rf.fab87bd62bc3ac5696030ec858ddfd8e.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/combination/combination_-_0ff3730d63d8a6fd4d66_jpg.rf.be2a3b717ca62a5ec51261304e5d7d59.jpg",
+      "label": "combination"
+    },
+    {
+      "path": "data/skin_types/sensitive/various_selfie_skin_with_many_pores_3a7bd68091c474fd01a3_jpg.rf.e487ff1426c6a791eea894f5ac72d9ab.jpg",
+      "label": "sensitive"
+    },
+    {
+      "path": "data/skin_types/normal/normal_c901ad2a48a155d3817f_jpg.rf.cf3d2a4ef01154ddd79299d8beef4aa1.jpg",
+      "label": "normal"
+    },
+    {
+      "path": "data/skin_types/dry/dry_00f1189752d6631b2b22_jpg.rf.971d716704bcf6dd3b46212870333b0b.jpg",
+      "label": "dry"
+    },
+    {
+      "path": "data/skin_types/normal/normal_39a5a0a01f958ee678f7_jpg.rf.4c312ae8b53bdeb47205fbcb561199c0.jpg",
+      "label": "normal"
+    }
+  ]
+}
